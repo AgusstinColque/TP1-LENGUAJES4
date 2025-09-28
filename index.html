@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajo Práctico N°1 - Subir Imagen</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Subir Imagen</h1>
+        
+        <div class="upload-section">
+            <input type="file" id="fileInput" accept="image/*">
+            <button onclick="subirImagen()">Seleccionar archivo</button>
+            <p id="status">Ningún archivo seleccionado</p>
+        </div>
+        
+        <div id="preview-section" class="preview-section hidden">
+            <h2>Vista previa:</h2>
+            <img id="imagePreview" alt="Vista previa de la imagen">
+            <div class="image-info">
+                <p><strong>Nombre del archivo:</strong> <span id="fileName"></span></p>
+                <p><strong>Tamaño:</strong> <span id="fileSize"></span></p>
+                <p><strong>Tipo:</strong> <span id="fileType"></span></p>
+            </div>
+        </div>
+        
+        <div id="error-message" class="error hidden">
+            Por favor selecciona un archivo de imagen válido (JPG, PNG, GIF, etc.)
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
